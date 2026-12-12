@@ -18,7 +18,7 @@ function App() {
         <div>
           <h1>Get started</h1>
           <p>
-            Edit <code>src/App.tsx</code> and save to test  version 2....<code>HMR</code>
+            Edit <code>src/App.tsx</code> and save to test  version 3........<code>HMR</code>
           </p>
         </div>
         <button
