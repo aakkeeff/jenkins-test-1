@@ -26,7 +26,7 @@ pipeline {
         }
         stage('trigger config pipeline') {
             steps {
-                build job: 'frontend-pipeline-1-config', parameters: [string(name: 'IMAGE_TAG', value: '${IMAGE_TAG}')]
+                build job: 'frontend-pipeline-1-config', parameters: [string(name: 'IMAGE_TAG', value: env.IMAGE_TAG)]
             }
         }
         stage('cleaning workspace') {
