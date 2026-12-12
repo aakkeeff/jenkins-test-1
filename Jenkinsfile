@@ -24,6 +24,11 @@ pipeline {
                 sh 'docker logout'
             }
         }
+        stage('trigger config pipeline') {
+            steps {
+                build job: 'frontend-pipeline-1-config', parameters: [string(name: 'IMAGE_TAG', value: '${IMAGE_TAG}')]
+            }
+        }
         stage('cleaning workspace') {
             steps {
                 cleanWs()
