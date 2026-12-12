@@ -7,6 +7,12 @@ pipeline {
     }
 
     stages {
+
+        stage('cleaning workspace') {
+            steps {
+                cleanWs()
+            }
+        }
         stage('docker build') {
             steps {
                 sh 'docker build -t ${IMAGE_NAME}:${IMAGE_TAG} .'
